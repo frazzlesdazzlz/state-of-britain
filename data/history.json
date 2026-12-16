@@ -784,5 +784,19 @@
     "errors": [
       "pay:ValueError"
     ]
+  },
+  {
+    "checked_at": "2026-12-16T18:44:40+00:00",
+    "changes": [
+      {
+        "id": "rent",
+        "from": "\u00a31,411/mo",
+        "to": "\u00a31,415/mo",
+        "at": "2026-12-16T18:44:40+00:00"
+      }
+    ],
+    "errors": [
+      "pay:ValueError"
+    ]
   }
 ]
