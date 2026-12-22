@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "last_checked": "2026-12-21T17:42:03+00:00",
-  "changed_count": 0,
+  "last_checked": "2026-12-22T15:39:47+00:00",
+  "changed_count": 3,
   "groups": [
     {
       "name": "Government finances",
@@ -9,35 +9,35 @@
         {
           "id": "debt",
           "label": "Public sector net debt",
-          "display": "\u00a33.058tn",
-          "period": "2026 OCT \u00b7 provisional",
+          "display": "\u00a33.063tn",
+          "period": "2026 NOV \u00b7 provisional",
           "source": "ONS",
           "comparison": "+\u00a378.5bn y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/hf6w/pusf",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "debt_gdp",
           "label": "Debt / GDP",
           "display": "95.8%",
-          "period": "2026 OCT \u00b7 provisional",
+          "period": "2026 NOV \u00b7 provisional",
           "source": "ONS",
           "comparison": "-1.3pp y/y",
           "direction": "\u2193",
           "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/hf6x/pusf",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "monthly_borrowing",
           "label": "Monthly borrowing",
-          "display": "\u00a317.0bn",
-          "period": "2026 OCT",
+          "display": "\u00a38.7bn",
+          "period": "2026 NOV",
           "source": "ONS",
           "comparison": "+\u00a32.9bn y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/j5ii/pusf",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "fy_borrowing",
@@ -78,13 +78,13 @@
         {
           "id": "debt_interest",
           "label": "Debt interest",
-          "display": "\u00a311.2bn",
-          "period": "2026 OCT",
+          "display": "\u00a38.1bn",
+          "period": "2026 NOV",
           "source": "ONS",
           "comparison": "+\u00a30.4bn y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/nmfx/pusf",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         }
       ]
     },
@@ -341,7 +341,7 @@
           "comparison": "2.9% previous month",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "pay",
@@ -374,7 +374,7 @@
           "comparison": "+1.1% y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/latest",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "rent",
@@ -385,7 +385,7 @@
           "comparison": "+3.6% y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/latest",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         }
       ]
     },
@@ -401,7 +401,7 @@
           "comparison": "vs June",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "gdp_3m",
@@ -412,7 +412,7 @@
           "comparison": "vs previous 3 months",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "unemployment",
@@ -423,7 +423,7 @@
           "comparison": "+0.2pp y/y",
           "direction": "\u2191",
           "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourmarketstatistics",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "employment",
@@ -434,7 +434,7 @@
           "comparison": "-0.1pp y/y",
           "direction": "\u2193",
           "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourmarketstatistics",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "inactivity",
@@ -445,7 +445,7 @@
           "comparison": "-0.1pp y/y",
           "direction": "\u2193",
           "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/labourmarketstatistics",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "payrolled",
@@ -490,7 +490,7 @@
           "comparison": "Next decision 4 February 2027",
           "direction": "\u2192",
           "source_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-          "retrieved_at": "2026-12-21T17:42:03+00:00"
+          "retrieved_at": "2026-12-22T15:39:47+00:00"
         },
         {
           "id": "broad_money",
@@ -641,7 +641,26 @@
     "GDP per person",
     "Debt interest"
   ],
-  "recent_changes": [],
+  "recent_changes": [
+    {
+      "id": "monthly_borrowing",
+      "from": "\u00a317.0bn",
+      "to": "\u00a38.7bn",
+      "at": "2026-12-22T15:39:47+00:00"
+    },
+    {
+      "id": "debt",
+      "from": "\u00a33.058tn",
+      "to": "\u00a33.063tn",
+      "at": "2026-12-22T15:39:47+00:00"
+    },
+    {
+      "id": "debt_interest",
+      "from": "\u00a311.2bn",
+      "to": "\u00a38.1bn",
+      "at": "2026-12-22T15:39:47+00:00"
+    }
+  ],
   "collector_status": "pay:ValueError",
   "history_series": {
     "debt_gdp": {
@@ -2185,7 +2204,7 @@
         },
         {
           "period": "2025 FEB",
-          "value": 92.9
+          "value": 92.8
         },
         {
           "period": "2025 MAR",
@@ -2217,7 +2236,7 @@
         },
         {
           "period": "2025 OCT",
-          "value": 93.9
+          "value": 93.8
         },
         {
           "period": "2025 NOV",
@@ -2225,7 +2244,7 @@
         },
         {
           "period": "2025 DEC",
-          "value": 94.2
+          "value": 94.1
         },
         {
           "period": "2026 JAN",
@@ -2237,7 +2256,7 @@
         },
         {
           "period": "2026 MAR",
-          "value": 93.0
+          "value": 92.9
         },
         {
           "period": "2026 APR",
@@ -2245,26 +2264,30 @@
         },
         {
           "period": "2026 MAY",
-          "value": 94.3
+          "value": 94.2
         },
         {
           "period": "2026 JUN",
-          "value": 94.7
+          "value": 94.5
         },
         {
           "period": "2026 JUL",
-          "value": 94.1
-        },
-        {
-          "period": "2026 AUG",
           "value": 93.9
         },
         {
+          "period": "2026 AUG",
+          "value": 93.8
+        },
+        {
           "period": "2026 SEP",
-          "value": 94.6
+          "value": 94.4
         },
         {
           "period": "2026 OCT",
+          "value": 95.4
+        },
+        {
+          "period": "2026 NOV",
           "value": 95.8
         }
       ]
@@ -3658,43 +3681,47 @@
         },
         {
           "period": "2026 JAN",
-          "value": 1502.0
+          "value": 2750.0
         },
         {
           "period": "2026 FEB",
-          "value": 12959.0
+          "value": 11707.0
         },
         {
           "period": "2026 MAR",
-          "value": 3208.0
+          "value": 3211.0
         },
         {
           "period": "2026 APR",
-          "value": 9758.0
+          "value": 9729.0
         },
         {
           "period": "2026 MAY",
-          "value": 11735.0
+          "value": 11700.0
         },
         {
           "period": "2026 JUN",
-          "value": 11752.0
+          "value": 11717.0
         },
         {
           "period": "2026 JUL",
-          "value": 7727.0
+          "value": 7687.0
         },
         {
           "period": "2026 AUG",
-          "value": 8884.0
+          "value": 8872.0
         },
         {
           "period": "2026 SEP",
-          "value": 10935.0
+          "value": 10916.0
         },
         {
           "period": "2026 OCT",
-          "value": 11150.0
+          "value": 11443.0
+        },
+        {
+          "period": "2026 NOV",
+          "value": 8140.0
         }
       ]
     },
@@ -5024,18 +5051,18 @@
     "gbp_usd": {
       "label": "GBP / USD",
       "display": "1.2776",
-      "observed_at": "18 Dec 2026",
+      "observed_at": "21 Dec 2026",
       "source": "Bank of England",
       "source_url": "https://www.bankofengland.co.uk/statistics/exchange-rates"
     },
     "bitcoin_gbp": {
       "label": "Bitcoin / GBP",
-      "display": "\u00a335,263",
-      "change_24h": -3.79,
-      "observed_at": "2026-12-21T17:41:15+00:00",
+      "display": "\u00a335,559",
+      "change_24h": 1.0,
+      "observed_at": "2026-12-22T15:38:38+00:00",
       "source": "CoinGecko",
       "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=gbp&include_24hr_change=true&include_last_updated_at=true"
     }
   },
-  "markets_last_checked": "2026-12-21T17:42:03+00:00"
+  "markets_last_checked": "2026-12-22T15:39:47+00:00"
 }
